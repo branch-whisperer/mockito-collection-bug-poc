@@ -1,0 +1,6 @@
+mvnw eol=lf
+**/*.sh eol=lf
+**/*.properties encoding=utf-8 eol=lf
+**/*.json encoding=utf-8 eol=lf
+**/*.yaml encoding=utf-8 eol=lf
+**/*.yml encoding=utf-8 eol=lf
